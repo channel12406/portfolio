@@ -516,43 +516,45 @@ a:hover .tooltip,
 .portfolio-box .service-icon .portfolio-item h4:hover{
     color: var(--main-color);
 }
-
-/* Contact Section */
-.contact {
-    padding: 2rem 5% 12rem;
+.contact{
+    padding-top: 2rem;
+    padding-bottom: 18rem;
 }
-
-.contact-wrapper {
+.contact-wrapper{
     display: flex;
     justify-content: center;
-    align-items: center;
     height: 100%;
 }
-
-.contact-form {
-    width: 100%;
-    max-width: 50rem;
+.contact-form{
+    width: 70rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
-
-.contact-form h3 {
-    font-size: 2.5rem;
+.contact-form h3{
+    font-size: 3rem;
     color: var(--main-color);
     margin-bottom: 2rem;
-    text-align: center;
 }
-
-.contact-form .field-box {
+.contact-form .field-box{
     display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
+    flex-wrap: wrap;
+    gap: 2rem;
 }
+.contact-form .field-box input{
 
-.contact-form .field-box input,
+    flex: 1 1 30;
+    padding: 2rem;
+    background: var(--third-bg-color);
+    border-radius: .6rem;
+    font-size: 1.6rem;
+    color: var(--white-color);
+}
 .contact-form .field-box textarea {
-    width: 100%;
+     height: 15rem;
+    resize: vertical;
+    min-height: 10rem;
+    width: 70%;
     padding: 1.5rem;
     background: var(--third-bg-color);
     border-radius: .6rem;
@@ -561,21 +563,8 @@ a:hover .tooltip,
     border: 1px solid transparent;
     transition: .3s;
 }
-
-.contact-form .field-box input:focus,
-.contact-form .field-box textarea:focus {
-    border-color: var(--main-color);
-}
-
-.contact-form .field-box textarea {
-    height: 15rem;
-    resize: vertical;
-    min-height: 10rem;
-}
-
 .contact-form .contact-btn {
     margin-top: 2rem;
-    width: 100%;
 }
 
 /* break point */
@@ -683,7 +672,8 @@ a:hover .tooltip,
         font-size: 2.3rem;
     }
     
-}@media screen and (max-width: 300px){
+}
+@media screen and (max-width: 300px){
     html{
         font-size: 45%;
     }
